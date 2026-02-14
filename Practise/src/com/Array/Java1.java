@@ -9,11 +9,11 @@ public class Java1 {
 		Student[1]=20;
 		Student[2]=90;
 		//Student[3]=40;
+		System.out.println("array example");
 		for(int i:Student) {
 			System.out.println(i);
 		}
 		
-
 	}
-
+  
 }
